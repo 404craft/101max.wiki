@@ -6,4 +6,4 @@ Welcome to the 101max wiki!
 * assign smoothing groups other than neighbors
 * make an object coarse
 * brute force method
-[Imgur](http://i.imgur.com/2ildnWQ.gifv)
+[img]http://i.imgur.com/2ildnWQ.gif[/img]
