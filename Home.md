@@ -6,4 +6,3 @@ Welcome to the 101max wiki!
 * assign smoothing groups other than neighbors
 * make an object coarse
 * brute force method
-![](http://i.imgur.com/2ildnWQ.gifv)
