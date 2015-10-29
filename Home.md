@@ -6,4 +6,4 @@ Welcome to the 101max wiki!
 * assign smoothing groups other than neighbors
 * make an object coarse
 * brute force method
-<blockquote class="imgur-embed-pub" lang="en" data-id="2ildnWQ"><a href="//imgur.com/2ildnWQ">View post on imgur.com</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+![](http://i.imgur.com/2ildnWQ.gifv)
