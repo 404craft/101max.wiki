@@ -10,6 +10,10 @@
 * distribute trees along target verts
 * limited functionality plugin
 
+### [time_out](https://github.com/404maciej/101max/blob/master/time_out.ms)
+* render diffuse and ambient occlusion (via material override) passes consecutively in mental ray
+* limited usability plugin
+
 ### [rad_mat](https://github.com/404maciej/101max/blob/master/rad_mat.ms)
 * assign same random material across all group members
 * assign a different random material to each individual member of the same group
