@@ -8,12 +8,14 @@
 * assign smoothing groups different to neighbors
 * i.e. make an object coarse
 * brute force method
+* [watch preview](https://vimeo.com/144137276)
 
 ### [manage_3](https://github.com/404maciej/101max/blob/master/manage_3.ms)
 * tree randomization
 * manage trees en-masse in your scene
 * distribute trees along target vertices i.e. country lane, forest road
 * limited functionality plugin
+* [watch preview](https://vimeo.com/144137276#t=0m46s)
 
 ### [time_out](https://github.com/404maciej/101max/blob/master/time_out.ms)
 * render diffuse and ambient occlusion (via material override) passes consecutively in mental ray
@@ -27,6 +29,7 @@
 * define source materials by defining material editor slot ranges 1-2 to 1-24
 * i.e. use this script to apply a random material to hundreds of /groups of objects/
 * limited functionality plugin
+* [watch preview](https://vimeo.com/144137276#t=2m38s)
 
 ### [soft_mat](https://github.com/404maciej/101max/blob/master/soft_mat.ms)
 * adjust round corners scene-wide
