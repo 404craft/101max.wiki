@@ -1,7 +1,7 @@
 ### [auto_rail](https://github.com/404maciej/101max/blob/master/auto_rail.ms)
--- aligns an object with line anchor points
--- useful for making handrails with splines for instance
--- limited functionality plugin
+* aligns an object with line anchor points
+* useful for making handrails with splines for instance
+* limited functionality plugin
 
 ### [clear_cut](https://github.com/404maciej/101max/blob/master/clear_cut.ms)
 * auto-assign random smoothing groups across all faces
