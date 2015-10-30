@@ -4,11 +4,11 @@
 * limited functionality plugin
 
 ### [clear_cut](https://github.com/404maciej/101max/blob/master/clear_cut.ms)
--- auto-assign random smoothing groups across all faces 
--- assign smoothing groups different to neighbors
--- make an object or selected faces coarse
--- reset smoothing groups on all or only selected faces (• - switch)
--- brute force method
+* auto-assign random smoothing groups across all faces 
+* assign smoothing groups different to neighbors
+* make an object or selected faces coarse
+* reset smoothing groups on all or only selected faces (• - switch)
+* brute force method
 * [watch preview](https://vimeo.com/144137276#t=0m0s)
 
 ### [manage_3](https://github.com/404maciej/101max/blob/master/manage_3.ms)
