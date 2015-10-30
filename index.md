@@ -9,7 +9,7 @@
 * make an object coarse
 * brute force method
 
-### [manage3](https://github.com/404maciej/101max/blob/master/manage3.ms)
+### [manage_3](https://github.com/404maciej/101max/blob/master/manage_3.ms)
 * tree randomizer
 * manage trees en-masse in your scene
 * distribute trees along target verts
