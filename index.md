@@ -1,23 +1,23 @@
 ### [auto_rail](https://github.com/404maciej/101max/blob/master/auto_rail.ms)
 * aligns an object with line anchor points
-* useful for making handrails with splines for instance
+* useful for making handrails with splines
 * limited functionality plugin
 
 ### [clear_cut](https://github.com/404maciej/101max/blob/master/clear_cut.ms)
 * auto-assign random smoothing groups across all faces
-* assign smoothing groups other than neighbors
-* make an object coarse
+* assign smoothing groups different to neighbors
+* i.e. make an object coarse
 * brute force method
 
 ### [manage_3](https://github.com/404maciej/101max/blob/master/manage_3.ms)
-* tree randomizer
+* tree randomization
 * manage trees en-masse in your scene
-* distribute trees along target verts
+* distribute trees along target vertices i.e. country lane, forest road
 * limited functionality plugin
 
 ### [time_out](https://github.com/404maciej/101max/blob/master/time_out.ms)
 * render diffuse and ambient occlusion (via material override) passes consecutively in mental ray
-* i.e. about to leave work and you need a preview render the next day without having to go through config - just hit time_out and leave!
+* i.e. about to leave work and you need a preview render the next day without having to go through config - just hit time_out and leave
 * limited usability plugin
 
 ### [rad_mat](https://github.com/404maciej/101max/blob/master/rad_mat.ms)
