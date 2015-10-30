@@ -1,5 +1,3 @@
-Welcome to the 101max wiki!
-
 ### [clear_cut](https://github.com/404maciej/101max/blob/master/clear_cut.ms)
 * auto-assign random smoothing groups across all faces
 * assign smoothing groups other than neighbors
@@ -24,4 +22,10 @@ Welcome to the 101max wiki!
 * adjust round corners scene-wide
 * iterate through multi/sub-object material list
 * use material ID channel value to grade material softness
+* limited functionality plugin
+
+### [spectrum](https://github.com/404maciej/101max/blob/master/spectrum.ms)
+* compute distance between two points of an object (i.e. an object is not to scale)
+* define target distance / real measurements of the object
+* auto-rescale an object locally or auto-rescale entire scene
 * limited functionality plugin
