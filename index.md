@@ -14,7 +14,7 @@
 * tree randomization
 * manage trees en-masse in your scene
 * distribute trees along target vertices i.e. country lane, forest road
-* [watch preview](https://vimeo.com/144137276#t=0m47s)
+* [watch preview](https://vimeo.com/144137276#t=0m38s)
 
 ### [time_out](https://github.com/404maciej/101max/blob/master/time_out.ms)
 * render diffuse and ambient occlusion (via material override) passes consecutively in mental ray
@@ -27,7 +27,7 @@
 * assign same random material to objects based on their distance from each other
 * define source materials by defining material editor slot ranges 1-2 to 1-24
 * i.e. use this script to apply a random material to hundreds of /groups of objects/
-* [watch preview](https://vimeo.com/144137276#t=2m39s)
+* [watch preview](https://vimeo.com/144137276#t=2m10s)
 
 ### [soft_mat](https://github.com/404maciej/101max/blob/master/soft_mat.ms)
 * adjust round corners scene-wide
