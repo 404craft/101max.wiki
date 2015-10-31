@@ -16,6 +16,10 @@
 * distribute trees along target vertices i.e. country lane, forest road
 * [watch preview](https://vimeo.com/144137276#t=0m38s)
 
+### [master_snap](https://github.com/404maciej/101max/blob/master/master_snap.ms)
+* snap two arrays of objects to each other based on their proximity
+* parent arrayA to arrayB
+
 ### [time_out](https://github.com/404maciej/101max/blob/master/time_out.ms)
 * render diffuse and ambient occlusion (via material override) passes consecutively in mental ray
 * i.e. about to leave work and you need a preview render the next day without having to go through config - just hit time_out and leave
