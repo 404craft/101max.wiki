@@ -1,7 +1,6 @@
 ### [auto_rail](https://github.com/404maciej/101max/blob/master/auto_rail.ms)
 * aligns an object with line anchor points
 * useful for making handrails with splines
-* limited functionality plugin
 
 ### [clear_cut](https://github.com/404maciej/101max/blob/master/clear_cut.ms)
 * auto-assign random smoothing groups across all faces 
@@ -15,7 +14,6 @@
 * tree randomization
 * manage trees en-masse in your scene
 * distribute trees along target vertices i.e. country lane, forest road
-* limited functionality plugin
 * [watch preview](https://vimeo.com/144137276#t=0m47s)
 
 ### [time_out](https://github.com/404maciej/101max/blob/master/time_out.ms)
@@ -29,17 +27,14 @@
 * assign same random material to objects based on their distance from each other
 * define source materials by defining material editor slot ranges 1-2 to 1-24
 * i.e. use this script to apply a random material to hundreds of /groups of objects/
-* limited functionality plugin
 * [watch preview](https://vimeo.com/144137276#t=2m39s)
 
 ### [soft_mat](https://github.com/404maciej/101max/blob/master/soft_mat.ms)
 * adjust round corners scene-wide
 * iterate through multi/sub-object material list
 * use material ID channel value to grade material softness
-* limited functionality plugin
 
 ### [spectrum](https://github.com/404maciej/101max/blob/master/spectrum.ms)
 * compute distance between two points of an object (i.e. an object is not to scale)
 * define target distance / real measurements of the object
-* auto-rescale an object locally or auto-rescale entire scene
-* limited functionality plugin
+* rescale an object locally or rescale entire scene
