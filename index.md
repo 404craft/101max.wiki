@@ -2,6 +2,7 @@
 * aligns an object with line anchor points
 * divide segments and align vs normalize / align
 * useful for making handrails with splines
+* [watch preview](https://vimeo.com/144137276#t=4m45s)
 
 ### [clear_cut](https://github.com/404maciej/101max/blob/master/clear_cut.ms)
 * auto-assign random smoothing groups across all faces 
@@ -20,7 +21,7 @@
 ### [master_snap](https://github.com/404maciej/101max/blob/master/master_snap.ms)
 * snap two arrays of objects to each other based on their proximity
 * parent arrayA to arrayB
-* [watch preview](https://vimeo.com/144137276#t=4m14s)
+* [watch preview](https://vimeo.com/144137276#t=4m15s)
 
 ### [time_out](https://github.com/404maciej/101max/blob/master/time_out.ms)
 * render diffuse and ambient occlusion (via material override) passes consecutively in mental ray
