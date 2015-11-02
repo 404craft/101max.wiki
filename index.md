@@ -1,5 +1,6 @@
 ### [auto_rail](https://github.com/404maciej/101max/blob/master/auto_rail.ms)
 * aligns an object with line anchor points
+* divide segments and align vs normalize / align
 * useful for making handrails with splines
 
 ### [clear_cut](https://github.com/404maciej/101max/blob/master/clear_cut.ms)
