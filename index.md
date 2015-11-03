@@ -23,11 +23,6 @@
 * parent arrayA to arrayB
 * [watch preview](https://vimeo.com/144137276#t=4m15s)
 
-### [time_out](https://github.com/404maciej/101max/blob/master/time_out.ms)
-* render diffuse and ambient occlusion (via material override) passes consecutively in mental ray
-* i.e. about to leave work and you need a preview render the next day without having to go through config - just hit time_out and leave
-* limited usability plugin
-
 ### [rad_mat](https://github.com/404maciej/101max/blob/master/rad_mat.ms)
 * assign same random material across all group members
 * assign a different random material to each individual member of the same group
@@ -45,3 +40,8 @@
 * compute distance between two points of an object (i.e. an object is not to scale)
 * define target distance / real measurements of the object
 * rescale an object locally or rescale entire scene
+
+### [time_out](https://github.com/404maciej/101max/blob/master/time_out.ms)
+* render diffuse and ambient occlusion (via material override) passes consecutively in mental ray
+* i.e. about to leave work and you need a preview render the next day without having to go through config - just hit time_out and leave
+* limited usability plugin
