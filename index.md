@@ -35,6 +35,7 @@
 * adjust round corners scene-wide
 * iterate through multi/sub-object material list
 * use material ID channel value to grade material softness
+* i.e. multiply final round corners value by Material Channel ID: 1 - rough, 7 - soft, 15 - very soft
 
 ### [spectrum](https://github.com/404maciej/101max/blob/master/spectrum.ms)
 * compute distance between two points of an object (i.e. an object is not to scale)
