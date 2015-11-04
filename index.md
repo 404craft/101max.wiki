@@ -2,7 +2,7 @@
 * aligns an object with line anchor points
 * divide segments and align vs normalize / align
 * useful for making handrails with splines
-* [watch preview](https://vimeo.com/144137276#t=4m44s)
+* [watch preview](https://vimeo.com/144137276#t=4m30s)
 
 ### [clear_cut](https://github.com/404maciej/101max/blob/master/clear_cut.ms)
 * auto-assign random smoothing groups across all faces 
@@ -19,12 +19,12 @@
 * tree randomization
 * manage trees en-masse in your scene
 * distribute trees along target vertices i.e. country lane, forest road
-* [watch preview](https://vimeo.com/144137276#t=0m38s)
+* [watch preview](https://vimeo.com/144137276#t=0m29s)
 
 ### [master_snap](https://github.com/404maciej/101max/blob/master/master_snap.ms)
 * snap two arrays of objects to each other based on their proximity
 * parent arrayA to arrayB
-* [watch preview](https://vimeo.com/144137276#t=4m15s)
+* [watch preview](https://vimeo.com/144137276#t=4m00s)
 
 ### [rad_mat](https://github.com/404maciej/101max/blob/master/rad_mat.ms)
 * assign same random material across all group members
@@ -32,13 +32,14 @@
 * assign same random material to objects based on their distance from each other
 * define source materials by defining material editor slot ranges 1-2 to 1-24
 * i.e. use this script to apply a random material to hundreds of /groups of objects/
-* [watch preview](https://vimeo.com/144137276#t=2m10s)
+* [watch preview](https://vimeo.com/144137276#t=2m00s)
 
 ### [soft_mat](https://github.com/404maciej/101max/blob/master/soft_mat.ms)
 * adjust round corners scene-wide
 * iterate through multi/sub-object material list
 * use material ID channel value to grade material softness
 * i.e. multiply final round corners value by Material Channel ID: 0 - sharp, 1 - rough, 7 - soft, 15 - very soft
+* [watch preview](https://vimeo.com/144137276#t=5m05s)
 
 ### [spectrum](https://github.com/404maciej/101max/blob/master/spectrum.ms)
 * compute distance between two anchors in an object (i.e. the object is not to scale)
@@ -46,6 +47,7 @@
 * define the ratio between target and source objects
 * rescale the object locally or rescale entire scene
 * use imaginary units instead of scene units
+* [watch preview](https://vimeo.com/144137276#t=6m42s)
 
 ### [time_out](https://github.com/404maciej/101max/blob/master/time_out.ms)
 * render diffuse and ambient occlusion (via material override) passes consecutively in mental ray
