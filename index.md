@@ -41,9 +41,11 @@
 * i.e. multiply final round corners value by Material Channel ID: 0 - sharp, 1 - rough, 7 - soft, 15 - very soft
 
 ### [spectrum](https://github.com/404maciej/101max/blob/master/spectrum.ms)
-* compute distance between two points of an object (i.e. an object is not to scale)
+* compute distance between two anchors in an object (i.e. the object is not to scale)
 * define target distance / real measurements of the object
-* rescale an object locally or rescale entire scene
+* define the ratio between target and source objects
+* rescale the object locally or rescale entire scene
+* use imaginary units instead of scene units
 
 ### [time_out](https://github.com/404maciej/101max/blob/master/time_out.ms)
 * render diffuse and ambient occlusion (via material override) passes consecutively in mental ray
