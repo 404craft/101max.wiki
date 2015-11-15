@@ -16,9 +16,10 @@
 * [watch preview](https://vimeo.com/144137276#t=0m0s)
 
 ### [manage_3](https://github.com/404maciej/101max/blob/master/manage_3.ms)
-* tree randomization
+
+* tree randomization and distribution
 * manage trees en-masse in your scene
-* distribute trees along target vertices i.e. country lane, forest road
+* distribute trees along target object's vertices i.e. country lane, forest road
 * [watch preview](https://vimeo.com/144137276#t=0m29s)
 
 ### [master_snap](https://github.com/404maciej/101max/blob/master/master_snap.ms)
