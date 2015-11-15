@@ -41,7 +41,7 @@
 * iterate through multi/sub-object material list
 * use material ID channel value to grade material softness
 * i.e. multiply final round corners value by Material Channel ID: 0 - sharp, 1 - rough, 7 - soft, 15 - very soft
-* [watch preview](https://vimeo.com/144137276#t=4m25s)
+* [watch preview](https://vimeo.com/144137276#t=4m24s)
 
 ### [spectrum](https://github.com/404maciej/101max/blob/master/spectrum.ms)
 * compute distance between two anchors in an object (i.e. the object is not to scale)
