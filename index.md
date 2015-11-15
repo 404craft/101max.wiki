@@ -21,6 +21,7 @@
 * manage trees en-masse in your scene
 * distribute trees along target object's vertices i.e. country lane, forest road
 * [watch preview](https://vimeo.com/144137276#t=0m29s)
+* [interface](https://cloud.githubusercontent.com/assets/8144040/11170300/49c8da84-8bd0-11e5-83ef-c4c9eec14927.jpg)
 
 ### [master_snap](https://github.com/404maciej/101max/blob/master/master_snap.ms)
 * snap two arrays of objects to each other based on their proximity
