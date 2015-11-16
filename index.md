@@ -55,7 +55,7 @@
 * parametric model of a solar system
 * can be used for showcasing spaceships as in [here](https://vimeo.com/40504508#t=0m5s)
 * [watch preview](https://vimeo.com/144137276#t=7m39s)
-* [interface](https://cloud.githubusercontent.com/assets/8144040/11170292/eddb1e44-8bcf-11e5-8146-006163c173b9.jpg)
+* [interface](https://cloud.githubusercontent.com/assets/8144040/11190131/4d3bc392-8c94-11e5-8f7d-e86c41aa3746.jpg)
 
 ### [time_out](https://github.com/404maciej/101max/blob/master/time_out.ms)
 * render diffuse and ambient occlusion (via material override) passes consecutively in mental ray
