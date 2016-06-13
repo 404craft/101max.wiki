@@ -5,6 +5,7 @@
 * [watch preview](https://vimeo.com/144137276#t=3m53s)
 
 ### [castle_gen](https://github.com/404maciej/101max/blob/master/castle_gen.ms)
+* new plugin under development
 * procudural fantasy town generator for [Water-Home models](https://www.cgtrader.com/3d-models/architectural-exterior/house/water-home)
 * create your own, personalized version of Merchant City Gdina in seconds
 * [watch preview](https://vimeo.com/144137276#t=0m3s)
