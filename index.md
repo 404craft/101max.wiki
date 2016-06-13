@@ -4,6 +4,10 @@
 * useful for making handrails with splines
 * [watch preview](https://vimeo.com/144137276#t=3m53s)
 
+### [castle_gen](https://github.com/404maciej/101max/blob/master/castle_gen.ms)
+* procudural fantasy town generator for [Water-Home models](https://www.cgtrader.com/3d-models/architectural-exterior/house/water-home)
+* [watch preview](https://vimeo.com/144137276#t=0m3s)
+
 ### [clear_cut](https://github.com/404maciej/101max/blob/master/clear_cut.ms)
 * auto-assign random smoothing groups across all faces 
 * assign smoothing groups different to neighbors
