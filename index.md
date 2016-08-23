@@ -1,4 +1,4 @@
-### [101bits](https://github.com/404maciej/101max/blob/master/_maxbits.ms)
+### [maxbits](https://github.com/404maciej/101max/blob/master/_maxbits.ms)
 * one-liners, snippets & overall simple programs
 * I wrote the below when working on animations or games at one point or another & used them to speed up my workflow
 
