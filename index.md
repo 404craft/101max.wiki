@@ -1,6 +1,6 @@
 ### [maxbits](https://github.com/404maciej/101max/blob/master/_maxbits.ms)
 * one-liners, snippets & overall simple programs
-* I wrote the below when working on animations or games at one point or another & used them to speed up my workflow
+* I use them to speed up my workflow while working on games or animations
 
 ### [auto_rail](https://github.com/404maciej/101max/blob/master/auto_rail.ms)
 * aligns an object with line anchor points
