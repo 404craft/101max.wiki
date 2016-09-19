@@ -65,7 +65,7 @@
 
 ### [stellar_101](https://github.com/404maciej/101max/blob/master/stellar_101.ms)
 * parametric model of a solar system
-* can be used for showcasing spaceships as in [video here](https://vimeo.com/40504508#t=0m5s)
+* can be used to showcase a starship as in [video here](https://vimeo.com/40504508#t=0m5s)
 * [watch preview](https://vimeo.com/146100081)
 * [interface](https://cloud.githubusercontent.com/assets/8144040/16446460/fbd3b27a-3de7-11e6-8483-4f610972795b.png)
 
