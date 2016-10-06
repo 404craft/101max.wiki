@@ -27,8 +27,8 @@
 * [watch preview](https://vimeo.com/144137276#t=0m3s)
 
 ### [colorific](https://github.com/404maciej/101max/blob/master/colorific.ms)
-* adjust wirecolor en masse i.e. color character rigs automatically
-* colorizer
+* adjust wirecolor en masse i.e. color & grade object hierarchies automatically
+* universal, easy to use colorizer
 
 ### [manage_3](https://github.com/404maciej/101max/blob/master/manage_3.ms)
 
