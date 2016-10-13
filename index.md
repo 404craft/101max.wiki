@@ -29,6 +29,7 @@
 ### [colorific](https://github.com/404maciej/101max/blob/master/colorific.ms)
 * adjust wirecolor en masse i.e. color & grade object hierarchies automatically
 * universal, easy to use colorizer
+* [watch preview](https://vimeo.com/187154912#t=0m1s)
 
 ### [manage_3](https://github.com/404maciej/101max/blob/master/manage_3.ms)
 
