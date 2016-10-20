@@ -31,6 +31,13 @@
 * universal, easy to use colorizer
 * [watch preview](https://vimeo.com/187154912#t=0m1s)
 
+### [colorific](https://github.com/404maciej/101max/blob/master/cray-z.ms)
+* short for "crayon for zbrush"
+* max to zbrush pipeline plugin
+* divides all in-scene meshes according to multimaterial ids and exports newly created objects as separate files
+* this way you can quickly and efficiently load .objs into separate layers in zbrush
+* new plugin under development
+
 ### [manage_3](https://github.com/404maciej/101max/blob/master/manage_3.ms)
 
 * tree randomization and distribution
