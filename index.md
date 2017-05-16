@@ -6,13 +6,13 @@
 * aligns an object with line anchor points
 * divide segments and align vs normalize / align
 * useful for making handrails with splines
-* [watch preview](https://vimeo.com/144137276#t=3m53s)
+* [watch preview](https://vimeo.com/144137276#t=3m53s) key:101max
 
 ### [castle_101](https://github.com/404maciej/101max/blob/master/castle_101.ms)
 * new plugin under development
 * procedural fantasy town generator for [Water-Home models](https://www.cgtrader.com/3d-models/architectural-exterior/house/water-home)
 * create your own, personalized version of Merchant City Gdina in seconds
-* [watch preview](https://vimeo.com/170929200#t=0m0s)
+* [watch preview](https://vimeo.com/170929200#t=0m0s) key:101max
 * [interface](https://cloud.githubusercontent.com/assets/8144040/16122609/09bfe746-33e8-11e6-8fd7-5b301cfae64d.jpg)
 
 ### [clear_cut](https://github.com/404maciej/101max/blob/master/clear_cut.ms)
@@ -24,12 +24,12 @@
   assigns same smoothing groups to faces sharing the same vertex which results
   in a crease after adding a turbosmooth
 * brute force method
-* [watch preview](https://vimeo.com/144137276#t=0m3s)
+* [watch preview](https://vimeo.com/144137276#t=0m3s) key:101max
 
 ### [colorific](https://github.com/404maciej/101max/blob/master/colorific.ms)
 * adjust wirecolor en masse i.e. color & grade object hierarchies automatically
 * universal, easy to use colorizer
-* [watch preview](https://vimeo.com/187154912#t=0m1s)
+* [watch preview](https://vimeo.com/187154912#t=0m1s) 101max
 
 ### [cray-z](https://github.com/404maciej/101max/blob/master/cray-z.ms)
 * short for "crayon for zbrush"
@@ -44,13 +44,13 @@
 * manage trees en-masse in your scene
 * distribute trees along target object's vertices
 * distribute along path i.e. country lane, forest road
-* [watch preview](https://vimeo.com/144137276#t=0m32s)
+* [watch preview](https://vimeo.com/144137276#t=0m32s) key:101max
 * [interface](https://cloud.githubusercontent.com/assets/8144040/11170300/49c8da84-8bd0-11e5-83ef-c4c9eec14927.jpg)
 
 ### [master_snap](https://github.com/404maciej/101max/blob/master/master_snap.ms)
 * snap two arrays of objects to each other based on their proximity
 * parent arrayA to arrayB
-* [watch preview](https://vimeo.com/144137276#t=3m23s)
+* [watch preview](https://vimeo.com/144137276#t=3m23s) key:101max
 
 ### [rad_mat](https://github.com/404maciej/101max/blob/master/rad_mat.ms)
 * assign same random material across all group members
@@ -58,14 +58,14 @@
 * assign same random material to objects based on their distance from each other
 * define source materials by defining material editor slot ranges 1-2 to 1-24
 * i.e. use this script to apply a random material to hundreds of /groups of objects/
-* [watch preview](https://vimeo.com/144137276#t=1m23s)
+* [watch preview](https://vimeo.com/144137276#t=1m23s) key:101max
 
 ### [soft_mat](https://github.com/404maciej/101max/blob/master/soft_mat.ms)
 * adjust round corners scene-wide
 * iterate through multi/sub-object material list
 * use material ID channel value to grade material softness
 * i.e. multiply final round corners value by Material Channel ID: 0 - sharp, 1 - rough, 7 - soft, 15 - very soft
-* [watch preview](https://vimeo.com/144137276#t=4m27s)
+* [watch preview](https://vimeo.com/144137276#t=4m27s) key:101max
 
 ### [spectrum](https://github.com/404maciej/101max/blob/master/spectrum.ms)
 * compute distance between two anchors in an object (i.e. the object is not to scale)
@@ -73,12 +73,12 @@
 * define the ratio between target and source objects
 * rescale the object locally or rescale entire scene
 * use imaginary units instead of scene units
-* [watch preview](https://vimeo.com/144137276#t=6m05s)
+* [watch preview](https://vimeo.com/144137276#t=6m05s) key:101max
 
 ### [stellar_101](https://github.com/404maciej/101max/blob/master/stellar_101.ms)
 * parametric model of a solar system
 * can be used to showcase a starship as in [video here](https://vimeo.com/40504508#t=0m5s)
-* [watch preview](https://vimeo.com/146100081)
+* [watch preview](https://vimeo.com/146100081) key:101max
 * [interface](https://cloud.githubusercontent.com/assets/8144040/16446460/fbd3b27a-3de7-11e6-8483-4f610972795b.png)
 
 ### [time_out](https://github.com/404maciej/101max/blob/master/time_out.ms)
