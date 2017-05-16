@@ -6,7 +6,7 @@
 * aligns an object with line anchor points
 * divide segments and align vs normalize / align
 * useful for making handrails with splines
-* [watch preview](https://vimeo.com/144137276#t=3m53s) key:101max
+* [watch preview](https://vimeo.com/144137276#t=3m53s) "101max"
 
 ### [castle_101](https://github.com/404maciej/101max/blob/master/castle_101.ms)
 * new plugin under development
