@@ -39,6 +39,9 @@
 * new plugin under development
 
 ### [hair-z](https://github.com/404maciej/101max/blob/master/hair-z.ms)
+* short for "hair for zbrush"
+* create geometrical hair from hair & fur modifier
+* new max to zbrush pipeline plug under development
 
 ### [manage_3](https://github.com/404maciej/101max/blob/master/manage_3.ms)
 
