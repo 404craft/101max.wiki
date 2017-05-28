@@ -38,6 +38,8 @@
 * this way you can quickly and efficiently load .objs into separate layers in zbrush
 * new plugin under development
 
+### [hair-z](https://github.com/404maciej/101max/blob/master/hair-z.ms)
+
 ### [manage_3](https://github.com/404maciej/101max/blob/master/manage_3.ms)
 
 * tree randomization and distribution
