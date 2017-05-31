@@ -42,6 +42,8 @@
 * short for "hair for zbrush"
 * create geometrical hair from hair & fur modifier
 * new max to zbrush pipeline plug under development
+* [watch preview](https://vimeo.com/219676940#t=0m0s) "101max"
+* [info](https://cloud.githubusercontent.com/assets/8144040/26632713/4c9807e2-4611-11e7-8506-2b61fedf009a.png)
 
 ### [manage_3](https://github.com/404maciej/101max/blob/master/manage_3.ms)
 
