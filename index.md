@@ -9,9 +9,8 @@
 * [watch preview](https://vimeo.com/144137276#t=3m53s) "101max"
 
 ### [castle_101](https://github.com/404maciej/101max/blob/master/castle_101.ms)
-* new plugin under development
-* procedural fantasy town generator for [Water-Home models](https://www.cgtrader.com/3d-models/architectural-exterior/house/water-home)
-* create your own, personalized version of Merchant City Gdina in seconds
+* procedural fantasy town generator for [Water-Home models](https://www.cgtrader.com/3d-models/exterior/cityscape/water-town)
+* create your own, personalized version of Water-Town in seconds
 * [watch preview](https://vimeo.com/170929200#t=0m0s) "101max"
 * [interface](https://cloud.githubusercontent.com/assets/8144040/16122609/09bfe746-33e8-11e6-8fd7-5b301cfae64d.jpg)
 
