@@ -28,7 +28,7 @@
 ### [colorific](https://github.com/404maciej/101max/blob/master/colorific.ms)
 * adjust wirecolor en masse i.e. color & grade object hierarchies automatically
 * universal, easy to use colorizer
-* [watch preview](https://vimeo.com/187154912#t=0m1s) "101max"
+* [watch preview](https://youtu.be/sjU91T5Cp0A)
 
 ### [cray-z](https://github.com/404maciej/101max/blob/master/cray-z.ms)
 * short for "crayon for zbrush"
@@ -45,7 +45,6 @@
 * [info](https://cloud.githubusercontent.com/assets/8144040/26632713/4c9807e2-4611-11e7-8506-2b61fedf009a.png)
 
 ### [manage_3](https://github.com/404maciej/101max/blob/master/manage_3.ms)
-
 * tree randomization and distribution
 * manage trees en-masse in your scene
 * distribute trees along target object's vertices
@@ -84,7 +83,7 @@
 ### [stellar_101](https://github.com/404maciej/101max/blob/master/stellar_101.ms)
 * parametric solar system model
 * can be used to showcase a starship as in [video here](https://vimeo.com/40504508#t=0m5s)
-* [watch preview](https://vimeo.com/146100081) "101max"
+* [watch preview](https://youtu.be/c-1Hls8C4uo)
 * [interface](https://cloud.githubusercontent.com/assets/8144040/16446460/fbd3b27a-3de7-11e6-8483-4f610972795b.png)
 
 ### [time_out](https://github.com/404maciej/101max/blob/master/time_out.ms)
