@@ -63,7 +63,7 @@
 * the text file is located inside the scene folder
 * feed the biped & model data along with the text file into the engine
 * ###-### clipName
-* [watch preview](https://vimeo.com/144137276#t=3m23s) "101max"
+* [watch preview](https://youtu.be/68exfXnZipo)
 
 ### [rad_mat](https://github.com/404maciej/101max/blob/master/rad_mat.ms)
 * assign same random material across all group members
