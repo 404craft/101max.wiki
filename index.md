@@ -61,7 +61,7 @@
 ### [mix-list](https://github.com/404maciej/101max/blob/master/mix-list.ms)
 * write target biped's mixer tracks into a text file along with animation ranges
 * the text file is located inside the scene folder
-* feed the biped & model data along with the text file into the engine
+* feed the character data along with the text file into the engine
 * ###-### clipName
 * [watch preview](https://youtu.be/68exfXnZipo)
 
