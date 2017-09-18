@@ -58,6 +58,10 @@
 * parent arrayA to arrayB
 * [watch preview](https://vimeo.com/144137276#t=3m23s) "101max"
 
+### [mix-list](https://github.com/404maciej/101max/blob/master/mix-list.ms)
+* write target biped's mixer tracks into a text file along with animation ranges
+* [watch preview](https://vimeo.com/144137276#t=3m23s) "101max"
+
 ### [rad_mat](https://github.com/404maciej/101max/blob/master/rad_mat.ms)
 * assign same random material across all group members
 * assign a different random material to each individual member of the same group
