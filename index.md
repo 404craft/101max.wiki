@@ -98,3 +98,6 @@
 * render diffuse and ambient occlusion (via material override) passes consecutively in mental ray
 * i.e. about to leave work and you need a preview render the next day without having to go through config - just hit time_out and leave
 * limited usability plugin
+
+version: I used Max 2013 for the most part
+disclaimer: I wrote the above with a specific task in mind - they might require tweaking to become useful to others
