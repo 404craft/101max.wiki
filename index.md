@@ -35,7 +35,8 @@
 * short for "crayon for zbrush"
 * max to zbrush pipeline plugin
 * divides all in-scene meshes according to multimaterial ids and exports newly created objects as separate files
-* this way you can quickly and efficiently load .objs into separate layers in zbrush
+* this way you can quickly and efficiently load .objs into separate layers in zbrush to create subtool dependant color groups
+* let's say you need a color preview of a - very - high-poly model you're working on in 3ds Max
 * new plugin under development
 
 ### [hair-z](https://github.com/404maciej/101max/blob/master/hair-z.ms)
